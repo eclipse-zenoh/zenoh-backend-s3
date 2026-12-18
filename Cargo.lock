@@ -4840,7 +4840,7 @@ dependencies = [
 
 [[package]]
 name = "zenoh-backend-s3"
-version = "1.10.2"
+version = "1.10.2-9-g857e4ee"
 dependencies = [
  "async-rustls",
  "async-trait",
